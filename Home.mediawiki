@@ -1,0 +1,6 @@
+Welcome to the '''HelloWorld''' wiki!
+
+There are various kinds of '''Hello World''' programs and scripts here.
+
+Enjoy<br />
+-Ken
